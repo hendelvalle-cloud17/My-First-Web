@@ -1,0 +1,50 @@
+/* Estilos generales de la página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f172a; /* Fondo oscuro moderno */
+  color: #f8fafc;            /* Letra clara */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Encabezado centrado */
+header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 2px solid #38bdf8;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #38bdf8;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Contenedor principal */
+main {
+  max-width: 600px;
+  margin: 0 auto; /* Centra la tarjeta en la pantalla */
+}
+
+/* Cada sección como una tarjeta */
+section {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  color: #38bdf8;
+  margin-top: 0;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 30px;
+  font-size: 14px;
+}
