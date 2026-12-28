@@ -48,3 +48,23 @@ footer {
   margin-top: 30px;
   font-size: 14px;
 }
+/* Sección de contacto centrada */
+.contacto {
+  text-align: center;
+}
+
+/* Botón moderno */
+.boton {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: bold;
+  text-decoration: none; /* Quita el subrayado azul por defecto */
+  padding: 12px 24px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.boton:hover {
+  background-color: #7dd3fc; /* Se aclara al pasar el mouse o tocar */
+}
